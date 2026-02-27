@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeonByte | Forward-Thinking Tech Blog</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Main Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo" id="home-link">NeonByte<span>.</span></a>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Blog</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- App Container -->
+    <div id="app">
+      <!-- Main Blog List View -->
+      <div id="blog-list-view" class="view active-view">
+        <!-- Hero Section -->
+        <header class="hero">
+          <div class="hero-overlay"></div>
+          <!-- The hero-bg.png is set via CSS -->
+          <div class="hero-content">
+            <span class="badge">Featured</span>
+            <h1 class="hero-title">
+              Exploring the Edge of <span class="highlight">Tomorrow</span>
+            </h1>
+            <p class="hero-subtitle">
+              Deep dives into artificial intelligence, cyberpunk aesthetics, and
+              the future of web design.
+            </p>
+            <a href="#partition" class="cta-button">Read the Blog</a>
+          </div>
+        </header>
+
+        <!-- Blog Partition / Grid -->
+        <section id="partition" class="blog-section">
+          <div class="section-header">
+            <h2>Latest Articles</h2>
+            <div class="divider"></div>
+          </div>
+          <div class="blog-grid" id="blog-grid">
+            <!-- Cards will be dynamically injected here by app.js -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Article Detail View -->
+      <div id="article-detail-view" class="view hidden-view">
+        <div class="article-container">
+          <button id="back-button" class="back-button">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M19 12H5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 19L5 12L12 5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Back to Articles
+          </button>
+          <article id="full-article">
+            <!-- Title, Metadata, Image, and Content injected by app.js -->
+          </article>
+        </div>
+      </div>
+      <!-- About View -->
+      <div id="about-view" class="view hidden-view" style="padding: 10rem 2rem; max-width: 800px; margin: 0 auto; min-height: 100vh;">
+        <h1 class="article-title">About NeonByte</h1>
+        <div class="article-body">
+            <p>NeonByte is a premier destination for forward-thinking web design, artificial intelligence, and cyberpunk aesthetics.</p>
+            <p>Our mission is to explore the fringes of digital culture and provide developers and designers with insights into the future of human-computer interaction.</p>
+        </div>
+      </div>
+
+      <!-- Contact View -->
+      <div id="contact-view" class="view hidden-view" style="padding: 10rem 2rem; max-width: 800px; margin: 0 auto; min-height: 100vh;">
+        <h1 class="article-title">Contact Us</h1>
+        <div class="article-body">
+            <p>Interested in collaborating? Got a tip on a new AI breakthrough?</p>
+            <p>Reach out to us at <strong style="color: var(--accent-color);">hello@neonbyte.digital</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
